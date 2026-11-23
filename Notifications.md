@@ -1,5 +1,7 @@
 **Administrators:** use [LINE OA Administrator Setup](https://github.com/uzimpp/torfun/wiki/LINE-OA-Administrator-Setup) for sender creation, credentials, webhook verification, account-link testing, the production worker, and delivery troubleshooting. This page describes user preferences and alert behavior.
 
+**Email administrators:** use [Email Administrator Setup](https://github.com/uzimpp/torfun/wiki/Email-Administrator-Setup) for SMTP configuration, optional Gmail credentials, receiving-address verification, worker setup, acceptance checks, and delivery troubleshooting.
+
 ## Choose events and channels
 
 Open **/settings** to configure notification preferences and destinations. Read in-app alerts at **/notifications**. Each event has independent in-app, email, and LINE choices.
