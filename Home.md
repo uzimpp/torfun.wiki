@@ -4,19 +4,19 @@ torfun helps a software house find Thai government software procurements it can 
 
 | I want to… | Start here |
 | --- | --- |
-| Understand the product and its boundaries | [Product Overview and Scope](Product-Overview-and-Scope) |
-| Find and review a procurement | [BD Officer Guide](BD-Officer-Guide) |
-| Set up my Company and understand a score | [Company Qualifications and Matching](Company-Qualifications-and-Matching) |
-| Receive alerts in the app, email, or LINE | [Notifications](Notifications) |
-| Manage ingestion, accounts, and moderation | [Administrator Guide](Administrator-Guide) |
-| Understand how procurements reach the app | [How Ingestion Works](How-Ingestion-Works) |
-| Understand the technical design | [System Architecture](System-Architecture) |
-| Run the project locally or contribute | [Developer Setup and Contribution](Developer-Setup-and-Contribution) |
-| Find HTTP contracts and stored entities | [API and Data Reference](API-and-Data-Reference) |
-| Release or operate the services | [Deployment and Operations](Deployment-and-Operations) |
-| Diagnose a problem or check a limitation | [Troubleshooting and Known Limitations](Troubleshooting-and-Known-Limitations) |
-| Understand security and confidential data | [Security and Data Handling](Security-and-Data-Handling) |
-| Update these pages | [Wiki Maintenance](Wiki-Maintenance) |
+| Understand the product and its boundaries | [Product Overview and Scope](https://github.com/uzimpp/torfun/wiki/Product-Overview-and-Scope) |
+| Find and review a procurement | [BD Officer Guide](https://github.com/uzimpp/torfun/wiki/BD-Officer-Guide) |
+| Set up my Company and understand a score | [Company Qualifications and Matching](https://github.com/uzimpp/torfun/wiki/Company-Qualifications-and-Matching) |
+| Receive alerts in the app, email, or LINE | [Notifications](https://github.com/uzimpp/torfun/wiki/Notifications) |
+| Manage ingestion, accounts, and moderation | [Administrator Guide](https://github.com/uzimpp/torfun/wiki/Administrator-Guide) |
+| Understand how procurements reach the app | [How Ingestion Works](https://github.com/uzimpp/torfun/wiki/How-Ingestion-Works) |
+| Understand the technical design | [System Architecture](https://github.com/uzimpp/torfun/wiki/System-Architecture) |
+| Run the project locally or contribute | [Developer Setup and Contribution](https://github.com/uzimpp/torfun/wiki/Developer-Setup-and-Contribution) |
+| Find HTTP contracts and stored entities | [API and Data Reference](https://github.com/uzimpp/torfun/wiki/API-and-Data-Reference) |
+| Release or operate the services | [Deployment and Operations](https://github.com/uzimpp/torfun/wiki/Deployment-and-Operations) |
+| Diagnose a problem or check a limitation | [Troubleshooting and Known Limitations](https://github.com/uzimpp/torfun/wiki/Troubleshooting-and-Known-Limitations) |
+| Understand security and confidential data | [Security and Data Handling](https://github.com/uzimpp/torfun/wiki/Security-and-Data-Handling) |
+| Update these pages | [Wiki Maintenance](https://github.com/uzimpp/torfun/wiki/Wiki-Maintenance) |
 
 ## A procurement's journey
 
@@ -35,4 +35,4 @@ The [repository documentation](https://github.com/uzimpp/torfun/blob/main/docs/R
 
 ## Documentation baseline
 
-Source-reviewed on **23 November 2026**, against [main at 28e7e52](https://github.com/uzimpp/torfun/commit/28e7e52e0c4892a3400b2c94454a824297f863b5). This is a repository review, not a claim that a deployed environment or external delivery was tested. See [Wiki Maintenance](Wiki-Maintenance) for verification and ownership conventions.
+Source-reviewed on **23 November 2026**, against [main at 28e7e52](https://github.com/uzimpp/torfun/commit/28e7e52e0c4892a3400b2c94454a824297f863b5). This is a repository review, not a claim that a deployed environment or external delivery was tested. See [Wiki Maintenance](https://github.com/uzimpp/torfun/wiki/Wiki-Maintenance) for verification and ownership conventions.
