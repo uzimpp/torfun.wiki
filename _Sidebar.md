@@ -9,6 +9,7 @@
 
 ### Administration
 
+- [Email setup](https://github.com/uzimpp/torfun/wiki/Email-Administrator-Setup)
 - [LINE OA setup](https://github.com/uzimpp/torfun/wiki/LINE-OA-Administrator-Setup)
 - [Administrator Guide](https://github.com/uzimpp/torfun/wiki/Administrator-Guide)
 - [How ingestion works](https://github.com/uzimpp/torfun/wiki/How-Ingestion-Works)
