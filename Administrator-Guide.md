@@ -10,6 +10,10 @@ Sign in with an account granted the **admin** role. Registration cannot claim ad
 | /admin/tor-reports | Review TOR reports and publication decisions |
 | /admin/notifications | Delivery failures and supported retries |
 
+## Set up the LINE Official Account
+
+Follow [LINE OA Administrator Setup](https://github.com/uzimpp/torfun/wiki/LINE-OA-Administrator-Setup) to create or identify the OA, enable Messaging API, configure API credentials and the webhook, link a BD officer test account, and verify worker-driven alert delivery. torfun admin access alone does not grant LINE provider or cloud-deployment permissions.
+
 ## Run ingestion
 
 1. Review the current Run state and recent failure log before starting another Run.
