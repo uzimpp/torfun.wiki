@@ -27,6 +27,10 @@ Use [API environment examples](https://github.com/uzimpp/torfun/blob/main/apps/a
 
 **NEXT_PUBLIC_API_URL is a build-time web value.** Changing its value requires rebuilding the web image. Verify configured web/API origins, OAuth callback, cookies, CORS, and any internal API origin in the target deployment.
 
+## LINE Official Account setup
+
+Use [LINE OA Administrator Setup](https://github.com/uzimpp/torfun/wiki/LINE-OA-Administrator-Setup) for the step-by-step provider setup, secret mapping, signed webhook checks, officer account linking, token handover, and end-to-end delivery checklist. Verify webhook replies and scheduled alert pushes separately.
+
 ## Notification operations
 
 The base deployment workflow wires the core API configuration; do not assume it provisions working email, LINE, or the notification scheduler.
