@@ -10,7 +10,6 @@
 ### Administration
 
 - [LINE OA setup](https://github.com/uzimpp/torfun/wiki/LINE-OA-Administrator-Setup)
-
 - [Administrator Guide](https://github.com/uzimpp/torfun/wiki/Administrator-Guide)
 - [How ingestion works](https://github.com/uzimpp/torfun/wiki/How-Ingestion-Works)
 - [Troubleshooting](https://github.com/uzimpp/torfun/wiki/Troubleshooting-and-Known-Limitations)
