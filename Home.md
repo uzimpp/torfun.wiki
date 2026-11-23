@@ -9,6 +9,7 @@ torfun helps a software house find Thai government software procurements it can 
 | Set up my Company and understand a score | [Company Qualifications and Matching](https://github.com/uzimpp/torfun/wiki/Company-Qualifications-and-Matching) |
 | Receive alerts in the app, email, or LINE | [Notifications](https://github.com/uzimpp/torfun/wiki/Notifications) |
 | Manage ingestion, accounts, and moderation | [Administrator Guide](https://github.com/uzimpp/torfun/wiki/Administrator-Guide) |
+| Configure the LINE Official Account as an administrator | [LINE OA Administrator Setup](https://github.com/uzimpp/torfun/wiki/LINE-OA-Administrator-Setup) |
 | Understand how procurements reach the app | [How Ingestion Works](https://github.com/uzimpp/torfun/wiki/How-Ingestion-Works) |
 | Understand the technical design | [System Architecture](https://github.com/uzimpp/torfun/wiki/System-Architecture) |
 | Run the project locally or contribute | [Developer Setup and Contribution](https://github.com/uzimpp/torfun/wiki/Developer-Setup-and-Contribution) |
