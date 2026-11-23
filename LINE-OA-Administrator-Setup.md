@@ -44,7 +44,7 @@ https://<api-host>/api/notifications/line/webhook
 
 The endpoint must have publicly reachable HTTPS with a trusted certificate. Save the URL, click **Verify**, and confirm **Success**, then enable **Use webhook**. Review greeting and automatic-reply settings in OA Manager and disable messages that conflict with torfun's replies. [LINE bot and webhook instructions](https://developers.line.biz/en/docs/messaging-api/building-bot/)
 
-Enable webhook redelivery if appropriate for the channel's operational policy; torfun deduplicates signed webhook events. The API verifies X-Line-Signature against the untouched raw request body. A valid signed verification request with an empty events array is accepted. Do not remove signature verification to make a check pass.
+Review LINE's [webhook redelivery instructions](https://developers.line.biz/en/docs/messaging-api/receiving-messages/#enable-webhook-redelivery) and enable redelivery if appropriate for the channel's operational policy; torfun deduplicates signed webhook events. The API verifies X-Line-Signature against the untouched raw request body. A valid signed verification request with an empty events array is accepted. Do not remove signature verification to make a check pass.
 
 **Expected result:** LINE's verification succeeds and sending a supported linking message produces torfun's reply. Opening the webhook in a browser sends a GET and is not a valid verification test.
 
